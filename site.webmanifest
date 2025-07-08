@@ -1,0 +1,32 @@
+{
+    "name": "Zero Grau Refrigeração",
+    "short_name": "Zero Grau",
+    "description": "Especialistas em Refrigeração e Climatização em São Paulo",
+    "start_url": "/",
+    "display": "standalone",
+    "background_color": "#0F172A",
+    "theme_color": "#3B82F6",
+    "icons": [
+        {
+            "src": "imagens/favicon.png",
+            "sizes": "48x48 72x72 96x96 128x128 144x144 152x152 192x192 384x384 512x512",
+            "type": "image/png"
+        }
+    ],
+    "shortcuts": [
+        {
+            "name": "Orçamento Rápido",
+            "short_name": "Orçamento",
+            "description": "Solicite um orçamento via WhatsApp rapidamente.",
+            "url": "/#contato",
+            "icons": [{ "src": "imagens/favicon.png", "sizes": "32x32" }]
+        },
+        {
+            "name": "Nossos Serviços",
+            "short_name": "Serviços",
+            "description": "Explore todos os serviços de refrigeração e climatização.",
+            "url": "/#servicos",
+            "icons": [{ "src": "imagens/favicon.png", "sizes": "32x32" }]
+        }
+    ]
+} 

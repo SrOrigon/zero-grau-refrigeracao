@@ -1,0 +1,355 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=5.0, user-scalable=yes">
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+    <meta name="theme-color" content="#0F172A">
+    <meta name="msapplication-tap-highlight" content="no">
+    <meta name="application-name" content="Zero Grau">
+    <meta name="apple-mobile-web-app-title" content="Zero Grau">
+    <meta name="apple-mobile-web-app-status-bar-style" content="default">
+    <meta name="apple-mobile-web-app-capable" content="yes">
+    <meta name="mobile-web-app-status-bar-style" content="default">
+    <meta name="mobile-web-app-capable" content="yes">
+    <meta name="format-detection" content="telephone=yes">
+    <meta name="color-scheme" content="light">
+    
+    <!-- SEO Meta Tags -->
+    <title>Conserto de Balcões Refrigerados | Zero Grau</title>
+    <meta name="description" content="Conserto de balcões refrigerados em São Paulo. Reparo de balcões para restaurantes, padarias e estabelecimentos comerciais. Garantia de 90 dias.">
+    <meta name="keywords" content="conserto balcões refrigerados, balcões restaurantes, balcões padarias, reparo balcões">
+    <meta name="author" content="Zero Grau Refrigeração">
+    <meta name="robots" content="index, follow, max-snippet:-1, max-image-preview:large, max-video-preview:-1">
+    
+    <!-- Canonical URL -->
+    <link rel="canonical" href="https://zerograurefrigeracao.com.br/servico-conserto-balcoes-refrigerados.html">
+    
+    <!-- Hreflang -->
+    <link rel="alternate" hreflang="pt-br" href="https://zerograurefrigeracao.com.br/servico-conserto-balcoes-refrigerados.html">
+    <link rel="alternate" hreflang="x-default" href="https://zerograurefrigeracao.com.br/servico-conserto-balcoes-refrigerados.html">
+    
+    <!-- Favicon -->
+    <link rel="icon" type="image/png" href="imagens/favicon.png">
+    <link rel="manifest" href="site.webmanifest">
+    <link rel="mask-icon" href="imagens/safari-pinned-tab.svg" color="#0F172A">
+    
+    <!-- Open Graph -->
+    <meta property="og:type" content="service">
+    <meta property="og:url" content="https://zerograurefrigeracao.com.br/servico-conserto-balcoes-refrigerados.html">
+    <meta property="og:site_name" content="Zero Grau Refrigeração">
+    <meta property="og:title" content="Conserto de Balcões Refrigerados | Zero Grau">
+    <meta property="og:description" content="Conserto de balcões refrigerados em São Paulo. Reparo de balcões para restaurantes, padarias e estabelecimentos comerciais.">
+    <meta property="og:image" content="https://zerograurefrigeracao.com.br/imagens/balcao-refrigerado-og.webp">
+    <meta property="og:image:secure_url" content="https://zerograurefrigeracao.com.br/imagens/balcao-refrigerado-og.webp">
+    <meta property="og:image:width" content="1200">
+    <meta property="og:image:height" content="630">
+    <meta property="og:image:alt" content="Técnico realizando o conserto de um balcão refrigerado em um estabelecimento comercial.">
+    <meta property="og:locale" content="pt_BR">
+    
+    <!-- Twitter Cards -->
+    <meta name="twitter:card" content="summary_large_image">
+    <meta name="twitter:title" content="Conserto de Balcões Refrigerados | Zero Grau">
+    <meta name="twitter:description" content="Conserto de balcões refrigerados em São Paulo. Reparo de balcões para restaurantes, padarias e estabelecimentos comerciais.">
+    <meta name="twitter:image" content="https://zerograurefrigeracao.com.br/imagens/balcao-refrigerado-twitter.webp">
+    
+    <!-- Resource Hints -->
+    <link rel="preconnect" href="https://fonts.googleapis.com" crossorigin>
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link rel="preconnect" href="https://cdnjs.cloudflare.com" crossorigin>
+    <link rel="preconnect" href="https://wa.me" crossorigin>
+    
+    <!-- Preload -->
+    <link rel="preload" href="style.css" as="style">
+    <link rel="preload" href="js/main.js" as="script">
+    <link rel="preload" href="imagens/balcao-refrigerado.webp" as="image" fetchpriority="high">
+    <link rel="preload" href="imagens/logo-zero-grau.webp" as="image" fetchpriority="high">
+    
+    <!-- Critical CSS Inline -->
+    <style>
+        :root{--primary:#0F172A;--secondary:#3B82F6;--white:#FFFFFF;--gray-700:#334155}
+        *{margin:0;padding:0;box-sizing:border-box}
+        html{scroll-behavior:smooth}
+        body{font-family:'Inter',-apple-system,BlinkMacSystemFont,'Segoe UI',sans-serif;line-height:1.6;color:var(--gray-700);background:var(--white);overflow-x:hidden}
+        body.loading{overflow:hidden;height:100vh}
+        .container{max-width:1200px;margin:0 auto;padding:0 1rem}
+        #preloader{position:fixed;top:0;left:0;width:100%;height:100%;background:linear-gradient(135deg,var(--primary) 0%,#1E293B 100%);display:flex;flex-direction:column;justify-content:center;align-items:center;z-index:10000;opacity:1;transition:opacity .4s,visibility .4s,transform .4s}
+        #preloader.hidden{opacity:0;visibility:hidden;transform:scale(.95)}
+        .spinner{border:6px solid rgba(255,255,255,0.1);border-top:6px solid var(--secondary);border-radius:50%;width:70px;height:70px;animation:spin .8s cubic-bezier(.68,-.55,.265,1.55) infinite}
+        .preloader-logo{max-width:140px;height:auto;animation:logoFloat 2s ease-in-out infinite alternate}
+        @keyframes spin{to{transform:rotate(360deg)}}
+        @keyframes logoFloat{to{transform:translateY(-10px)}}
+        .top-bar{background:linear-gradient(90deg,#87CEEB 0%,#4682B4 25%,#1E90FF 50%,#0066CC 75%,#003366 100%);color:var(--white);font-size:.875rem;position:fixed;top:0;left:0;right:0;height:40px;z-index:1001;transition:transform .3s ease}
+        .header{position:fixed;top:40px;left:0;right:0;height:80px;background:rgba(255,255,255,0.95);backdrop-filter:blur(10px);border-bottom:1px solid #E2E8F0;z-index:1000;transition:all .3s ease}
+        main.pagina-servico{padding-top:120px;margin-top:0!important}
+        .skip-link{position:absolute;top:-40px;left:0;background:var(--primary);color:var(--white);padding:8px;text-decoration:none;z-index:10001}
+        .skip-link:focus{top:0}
+    </style>
+    
+    <link rel="stylesheet" href="style.css" media="print" onload="this.media='all'">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css" media="print" onload="this.media='all'">
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&display=swap" rel="stylesheet" media="print" onload="this.media='all'">
+    
+    <!-- Schema.org JSON-LD -->
+    <script type="application/ld+json">
+    {
+        "@context": "https://schema.org",
+        "@graph": [
+            {
+                "@type": "HVACBusiness",
+                "@id": "https://zerograurefrigeracao.com.br/#provider",
+                "name": "Zero Grau Refrigeração",
+                "telephone": "+5543991869631",
+                "email": "zerograuempresarial@gmail.com",
+                "address": {
+                    "@type": "PostalAddress",
+                    "streetAddress": "Rua das Indústrias, 500",
+                    "addressLocality": "São Paulo",
+                    "addressRegion": "SP",
+                    "postalCode": "04000-000",
+                    "addressCountry": "BR"
+                },
+                "url": "https://zerograurefrigeracao.com.br/",
+                "image": "https://zerograurefrigeracao.com.br/imagens/logo-zero-grau.webp",
+                "priceRange": "$$",
+                "areaServed": {
+                    "@type": "GeoCircle",
+                    "geoMidpoint": {"@type": "GeoCoordinates", "latitude": "-23.5505", "longitude": "-46.6333"},
+                    "geoRadius": "50000"
+                }
+            },
+            {
+                "@type": "Service",
+                "serviceType": "Conserto de Balcão Refrigerado",
+                "provider": {"@id": "https://zerograurefrigeracao.com.br/#provider"},
+                "name": "Conserto de Balcões Refrigerados",
+                "description": "Serviço especializado de conserto e manutenção para todos os tipos de balcões refrigerados, incluindo expositores, vitrines e balcões de açougue e padaria.",
+                "url": "https://zerograurefrigeracao.com.br/servico-conserto-balcoes-refrigerados.html",
+                "category": "Refrigeração Comercial",
+                "image": "https://zerograurefrigeracao.com.br/imagens/balcao-refrigerado.webp",
+                "offers": {
+                    "@type": "Offer",
+                    "priceCurrency": "BRL",
+                    "price": "A partir de 150.00"
+                }
+            },
+            {
+                "@type": "FAQPage",
+                "mainEntity": [
+                    {
+                        "@type": "Question",
+                        "name": "Meu balcão refrigerado não está gelando, o que pode ser?",
+                        "acceptedAnswer": {
+                            "@type": "Answer",
+                            "text": "As causas mais comuns são vazamento de gás, problemas no compressor, termostato desregulado ou sujeira no condensador. Nossos técnicos fazem um diagnóstico preciso para identificar e resolver o problema rapidamente."
+                        }
+                    },
+                    {
+                        "@type": "Question",
+                        "name": "Vocês consertam balcões de todas as marcas?",
+                        "acceptedAnswer": {
+                            "@type": "Answer",
+                            "text": "Sim, nossa equipe é qualificada para consertar balcões e expositores refrigerados das principais marcas do mercado, como Gelopar, Fricon, Metalfrio, Refrimate, entre outras."
+                        }
+                    },
+                    {
+                        "@type": "Question",
+                        "name": "Qual a garantia do conserto?",
+                        "acceptedAnswer": {
+                            "@type": "Answer",
+                            "text": "Oferecemos uma garantia padrão de 90 dias para as peças substituídas e para a mão de obra do serviço realizado, assegurando a qualidade e durabilidade do nosso trabalho."
+                        }
+                    }
+                ]
+            }
+        ]
+    }
+    </script>
+</head>
+<body class="loading">
+    <div id="preloader">
+        <div class="spinner"></div>
+        <img src="imagens/logo-zero-grau.webp" alt="Logo Zero Grau Refrigeração" class="preloader-logo">
+    </div>
+
+    <a href="#main-content" class="skip-link">Pular para o conteúdo principal</a>
+
+    <div class="top-bar">
+        <div class="container">
+            <div class="top-bar-content">
+                <div class="top-bar-left">
+                    <span class="top-bar-text"><i class="fas fa-star"></i> Especialistas em Refrigeração Comercial</span>
+                </div>
+                <div class="top-bar-right">
+                    <span class="top-bar-text"><i class="fas fa-clock"></i> Atendimento Emergencial</span>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <header id="main-header">
+      <div id="menu-container"></div>
+    </header>
+
+    <main id="main-content" class="pagina-servico">
+        <section class="servico-conteudo" id="servico">
+            <div class="container">
+                <div class="servico-grid-layout">
+                    <div class="servico-descricao">
+                        <h2>Conserto Especializado em Balcões Refrigerados</h2>
+                        <p class="texto-destaque">
+                            <strong>Seu balcão refrigerado parou? Cada minuto conta.</strong> Somos especialistas no conserto de balcões para açougues, padarias, lanchonetes e mercados, garantindo agilidade para não comprometer seus produtos.
+                        </p>
+                        
+                        <div class="alerta-importante">
+                            <i class="fas fa-exclamation-triangle"></i>
+                            <div>
+                                <h4>Não perca produtos nem vendas!</h4>
+                                <p>Um balcão quebrado significa prejuízo. Nosso <strong>atendimento emergencial</strong> visa resolver o problema no menor tempo possível para proteger seu investimento.</p>
+                            </div>
+                        </div>
+                        
+                        <h3>Problemas Comuns que Resolvemos:</h3>
+                        <div class="problemas-grid">
+                            <div class="problema-item">
+                                <i class="fas fa-thermometer-empty"></i>
+                                <div><strong>Não Gela o Suficiente</strong><p>Ajustamos e reparamos o sistema para atingir a temperatura ideal.</p></div>
+                            </div>
+                            <div class="problema-item">
+                                <i class="fas fa-power-off"></i>
+                                <div><strong>Não Liga ou Desliga Sozinho</strong><p>Solucionamos falhas elétricas, no termostato ou no compressor.</p></div>
+                            </div>
+                            <div class="problema-item">
+                                <i class="fas fa-snowflake"></i>
+                                <div><strong>Acúmulo de Gelo</strong><p>Corrigimos problemas no sistema de degelo (defrost).</p></div>
+                            </div>
+                            <div class="problema-item">
+                                <i class="fas fa-tint"></i>
+                                <div><strong>Vazamento de Água</strong><p>Desobstruímos drenos e corrigimos falhas de condensação.</p></div>
+                            </div>
+                            <div class="problema-item">
+                                <i class="fas fa-volume-up"></i>
+                                <div><strong>Barulhos Excessivos</strong><p>Identificamos e reparamos peças soltas ou problemas no motor.</p></div>
+                            </div>
+                            <div class="problema-item">
+                                <i class="fas fa-lightbulb"></i>
+                                <div><strong>Iluminação Defeituosa</strong><p>Trocamos lâmpadas e reatores para destacar seus produtos.</p></div>
+                            </div>
+                        </div>
+
+                        <div class="secao-vantagens">
+                            <h3>Tipos de Equipamentos que Atendemos:</h3>
+                            <div class="vantagens-grid">
+                                <div class="vantagem-item"><i class="fas fa-store"></i><h4>Balcões Expositores</h4></div>
+                                <div class="vantagem-item"><i class="fas fa-bread-slice"></i><h4>Vitrines de Padaria</h4></div>
+                                <div class="vantagem-item"><i class="fas fa-drumstick-bite"></i><h4>Balcões de Açougue</h4></div>
+                                <div class="vantagem-item"><i class="fas fa-cheese"></i><h4>Expositores de Frios e Laticínios</h4></div>
+                                <div class="vantagem-item"><i class="fas fa-wine-bottle"></i><h4>Expositores de Bebidas</h4></div>
+                                <div class="vantagem-item"><i class="fas fa-ice-cream"></i><h4>Balcões de Sorvete</h4></div>
+                            </div>
+                        </div>
+                        
+                        <blockquote class="depoimento-subpagina">
+                            <p>O balcão do meu açougue parou na sexta-feira. A Zero Grau chegou rápido, diagnosticou o problema no compressor e consertou no mesmo dia. Salvaram meu estoque e meu fim de semana!</p>
+                            <footer>- João Pereira, Açougueiro - Ipiranga, SP</footer>
+                        </blockquote>
+                    </div>
+                    
+                    <aside class="servico-sidebar">
+                        <picture>
+                            <source srcset="imagens/balcao-refrigerado.webp" type="image/webp">
+                            <img src="imagens/balcao-refrigerado.webp" alt="Técnico da Zero Grau realizando o conserto de um balcão expositor refrigerado" loading="lazy" class="servico-sidebar-image">
+                        </picture>
+                        <div class="info-destaque-card-new">
+                             <div class="info-item-destaque-new">
+                                <i class="fas fa-clock"></i>
+                                <div><strong>Atendimento Emergencial</strong><p>Prioridade para o seu negócio</p></div>
+                            </div>
+                             <div class="info-item-destaque-new">
+                                <i class="fas fa-tools"></i>
+                                <div><strong>Peças de Reposição</strong><p>Componentes de qualidade</p></div>
+                            </div>
+                             <div class="info-item-destaque-new">
+                                <i class="fas fa-shield-alt"></i>
+                                <div><strong>Garantia do Serviço</strong><p>Mão de obra e peças</p></div>
+                            </div>
+                             <div class="info-item-destaque-new">
+                                <i class="fas fa-user-tie"></i>
+                                <div><strong>Técnicos Especializados</strong><p>Refrigeração comercial</p></div>
+                            </div>
+                            <div class="card-cta">
+                                <a href="https://wa.me/5543991869631?text=Olá! Meu balcão refrigerado quebrou, preciso de um conserto urgente!" target="_blank" rel="noopener noreferrer" class="btn-card-whatsapp">
+                                    <i class="fab fa-whatsapp"></i>
+                                    Conserto Urgente
+                                </a>
+                            </div>
+                        </div>
+                    </aside>
+                </div>
+            </div>
+        </section>
+
+        <!-- CTA Final Moderna -->
+        <section class="cta-manutencao">
+          <div class="cta-manutencao__container">
+            <h2 class="cta-manutencao__title">
+              Conforto Garantido: Agende a Manutenção do Seu Ar-Condicionado!
+            </h2>
+            <ul class="cta-manutencao__benefits">
+              <li><i class="fas fa-bolt"></i> Economia de energia</li>
+              <li><i class="fas fa-shield-alt"></i> Mais segurança e durabilidade</li>
+              <li><i class="fas fa-clock"></i> Atendimento rápido</li>
+            </ul>
+            <a href="#contato" class="cta-manutencao__button">
+              <i class="fas fa-tools"></i> Solicitar Manutenção
+            </a>
+          </div>
+        </section>
+    </main>
+
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-brand">
+                    <img src="imagens/logo-zero-grau.webp" alt="Zero Grau Refrigeração" class="footer-logo">
+                    <p>Especialistas em refrigeração e climatização com mais de 10 anos de experiência.</p>
+                </div>
+                <div class="footer-links">
+                    <h4>Navegação</h4>
+                    <ul>
+                        <li><a href="index.html#inicio">Início</a></li>
+                        <li><a href="index.html#servicos">Serviços</a></li>
+                        <li><a href="index.html#sobre">Sobre Nós</a></li>
+                        <li><a href="index.html#contato">Contato</a></li>
+                    </ul>
+                </div>
+                <div class="footer-contact">
+                    <h4>Contato Direto</h4>
+                    <ul>
+                        <li><a href="tel:+5543991869631"><i class="fas fa-phone"></i> (43) 99186-9631</a></li>
+                        <li><a href="https://wa.me/5543991869631" target="_blank"><i class="fab fa-whatsapp"></i> WhatsApp</a></li>
+                        <li><a href="mailto:zerograuempresarial@gmail.com"><i class="fas fa-envelope"></i> zerograuempresarial@gmail.com</a></li>
+                    </ul>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2024 Zero Grau Refrigeração. Todos os direitos reservados.</p>
+            </div>
+        </div>
+    </footer>
+
+    <a href="https://wa.me/5543991869631?text=Olá! Preciso de um conserto de balcão refrigerado." target="_blank" rel="noopener noreferrer" class="whatsapp-float" aria-label="Fale conosco pelo WhatsApp">
+        <i class="fab fa-whatsapp"></i>
+    </a>
+
+    <script src="js/main.js" type="module"></script>
+    <script>
+      fetch('menu.html')
+        .then(res => res.text())
+        .then(html => {
+          document.getElementById('menu-container').innerHTML = html;
+          if (window.initMobileMenu) window.initMobileMenu();
+        });
+    </script>
+</body>
+</html> 
