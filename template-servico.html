@@ -1,0 +1,415 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=5.0, user-scalable=yes">
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+    <meta name="theme-color" content="#0A2647">
+    <meta name="msapplication-tap-highlight" content="no">
+    <meta name="msapplication-TileColor" content="#0F172A">
+    <meta name="application-name" content="Zero Grau">
+    <meta name="apple-mobile-web-app-title" content="Zero Grau">
+    <meta name="apple-mobile-web-app-status-bar-style" content="default">
+    <meta name="apple-mobile-web-app-capable" content="yes">
+    <meta name="mobile-web-app-status-bar-style" content="default">
+    <meta name="mobile-web-app-capable" content="yes">
+    <meta name="format-detection" content="telephone=yes">
+    
+    <!-- SEO Meta Tags -->
+    <title>[TÍTULO DO SERVIÇO] - Zero Grau Refrigeração</title>
+    <meta name="description" content="[DESCRIÇÃO DO SERVIÇO] - Serviço especializado com garantia e atendimento rápido. Solicite um orçamento!">
+    <meta name="keywords" content="[PALAVRAS-CHAVE DO SERVIÇO], refrigeração, climatização, zero grau, [CIDADE]">
+    <meta name="author" content="Zero Grau Refrigeração">
+    <meta name="robots" content="index, follow">
+    
+    <!-- Open Graph Meta Tags -->
+    <meta property="og:type" content="website">
+    <meta property="og:url" content="https://zerograurefrigeracao.com.br/[URL-DO-SERVICO]">
+    <meta property="og:title" content="[TÍTULO DO SERVIÇO] - Zero Grau Refrigeração">
+    <meta property="og:description" content="[DESCRIÇÃO DO SERVIÇO] - Serviço especializado com garantia e atendimento rápido.">
+    <meta property="og:image" content="https://zerograurefrigeracao.com.br/imagens/[IMAGEM-DO-SERVICO]">
+    
+    <!-- Twitter Meta Tags -->
+    <meta name="twitter:card" content="summary_large_image">
+    <meta name="twitter:title" content="[TÍTULO DO SERVIÇO] - Zero Grau Refrigeração">
+    <meta name="twitter:description" content="[DESCRIÇÃO DO SERVIÇO] - Serviço especializado com garantia e atendimento rápido.">
+    <meta name="twitter:image" content="https://zerograurefrigeracao.com.br/imagens/[IMAGEM-DO-SERVICO]">
+    
+    <!-- Schema.org JSON-LD -->
+    <script type="application/ld+json">
+    {
+        "@context": "https://schema.org",
+        "@type": "Service",
+        "name": "[TÍTULO DO SERVIÇO]",
+        "description": "[DESCRIÇÃO DO SERVIÇO]",
+        "provider": {
+            "@type": "Organization",
+            "@id": "https://zerograurefrigeracao.com.br/#organization"
+        },
+        "areaServed": {
+            "@type": "City",
+            "name": "Londrina"
+        },
+        "hasOfferCatalog": {
+            "@type": "OfferCatalog",
+            "name": "Serviços Inclusos",
+            "itemListElement": [
+                {
+                    "@type": "Offer",
+                    "itemOffered": {
+                        "@type": "Service",
+                        "name": "[SERVIÇO INCLUSO 1]"
+                    }
+                },
+                {
+                    "@type": "Offer",
+                    "itemOffered": {
+                        "@type": "Service",
+                        "name": "[SERVIÇO INCLUSO 2]"
+                    }
+                }
+            ]
+        },
+        "image": "https://zerograurefrigeracao.com.br/imagens/[IMAGEM-DO-SERVICO]",
+        "offers": {
+            "@type": "Offer",
+            "availability": "https://schema.org/InStock",
+            "priceSpecification": {
+                "@type": "PriceSpecification",
+                "price": "[PREÇO-BASE]",
+                "priceCurrency": "BRL"
+            }
+        }
+    }
+    </script>
+    
+    <!-- Preload de recursos críticos otimizado -->
+    <link rel="preload" href="style.css" as="style" fetchpriority="high">
+    <link rel="preload" href="subpaginas.css" as="style">
+    <link rel="preload" href="js/main.js" as="script">
+    <link rel="preload" href="imagens/logo-zero-grau.webp" as="image" fetchpriority="high">
+    <link rel="preload" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" as="style">
+    <link rel="icon" type="image/png" href="imagens/favicon.png">
+    
+    <!-- DNS Prefetch -->
+    <link rel="dns-prefetch" href="//fonts.googleapis.com">
+    <link rel="dns-prefetch" href="//fonts.gstatic.com">
+    <link rel="dns-prefetch" href="//cdnjs.cloudflare.com">
+    <link rel="dns-prefetch" href="//wa.me">
+    
+    <!-- Preconnect -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link rel="preconnect" href="https://cdnjs.cloudflare.com">
+    
+    <!-- CSS -->
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="subpaginas.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+
+        <style>
+        /* Touch device optimizations */
+        @media (hover: none) and (pointer: coarse) {
+            .service-card:hover { transform: none; }
+            .service-card:active { transform: scale(0.98); }
+            .btn:hover { transform: none; }
+            .btn:active { transform: scale(0.96); }
+        }
+        
+        /* High DPI displays */
+        @media (-webkit-min-device-pixel-ratio: 2), (min-resolution: 192dpi) {
+            .logo, .service-image img { image-rendering: -webkit-optimize-contrast; }
+        }
+        </style>
+        </head>
+<body>
+    <!-- Preloader -->
+    <div id="preloader">
+        <div class="spinner"></div>
+        <img src="imagens/logo-zero-grau.webp" alt="Logo Zero Grau Refrigeração" class="preloader-logo">
+    </div>
+
+    <!-- Skip Link -->
+    <a href="#main-content" class="skip-link">Pular para o conteúdo principal</a>
+    
+    <!-- Top Bar -->
+    <div class="top-bar">
+        <div class="container">
+            <div class="top-bar-content">
+                <div class="top-bar-left">
+                    <span class="top-bar-text">
+                        <i class="fas fa-star" aria-hidden="true"></i>
+                        Especialistas em Refrigeração há mais de 10 anos!
+                    </span>
+                </div>
+                <div class="top-bar-right">
+                    <span class="top-bar-text">
+                        <i class="fas fa-clock" aria-hidden="true"></i>
+                        Chegamos em 30 minutos
+                    </span>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- Header -->
+    <header class="header" role="banner">
+        <div class="container">
+            <nav class="navbar" role="navigation" aria-label="Navegação principal">
+                <a href="/" class="logo" aria-label="Zero Grau Refrigeração - Página Inicial">
+                    <img src="imagens/logo-zero-grau.webp" 
+                         alt="Logo Zero Grau Refrigeração" 
+                         width="150" 
+                         height="40"
+                         loading="eager">
+                </a>
+                
+                <button class="menu-toggle" 
+                        aria-label="Abrir menu de navegação" 
+                        aria-expanded="false"
+                        aria-controls="nav-menu">
+                    <span></span>
+                    <span></span>
+                    <span></span>
+                </button>
+                
+                <div class="nav-menu" id="nav-menu">
+                    <a href="/#inicio" class="nav-link">Início</a>
+                    <a href="/#servicos" class="nav-link">Serviços</a>
+                    <a href="/#sobre" class="nav-link">Sobre</a>
+                    <a href="/#numeros" class="nav-link">Números</a>
+                    <a href="/#faq" class="nav-link">FAQ</a>
+                    <a href="/#contato" class="nav-link">Contato</a>
+                </div>
+            </nav>
+        </div>
+    </header>
+
+    <main id="main-content">
+        <!-- Hero Section -->
+        <section class="servico-hero" aria-labelledby="servico-title">
+            <div class="container">
+                <div class="servico-hero-content">
+                    <h1 id="servico-title" class="fade-in">[TÍTULO DO SERVIÇO]</h1>
+                    <p class="servico-subtitle fade-in">[SUBTÍTULO/DESCRIÇÃO BREVE DO SERVIÇO]</p>
+                    <div class="servico-hero-buttons fade-in">
+                        <a href="index.html#contato" class="btn btn-primary">
+                            <i class="fas fa-calendar-alt" aria-hidden="true"></i>
+                            Agendar Visita
+                        </a>
+                        <a href="https://wa.me/5543991869631" 
+                           class="btn btn-outline"
+                           target="_blank"
+                           rel="noopener noreferrer">
+                            <i class="fab fa-whatsapp" aria-hidden="true"></i>
+                            Orçamento via WhatsApp
+                        </a>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Conteúdo Principal -->
+        <section class="servico-content" aria-labelledby="servico-descricao">
+            <div class="container">
+                <div class="servico-grid">
+                    <!-- Coluna Principal -->
+                    <div class="servico-main">
+                        <h2 id="servico-descricao" class="section-title fade-in">
+                            [TÍTULO DA DESCRIÇÃO]
+                        </h2>
+                        <div class="servico-texto fade-in">
+                            <p>[DESCRIÇÃO DETALHADA DO SERVIÇO]</p>
+                        </div>
+
+                        <!-- Problemas Resolvidos -->
+                        <div class="problemas-section mt-5">
+                            <h3 class="fade-in">Problemas que Resolvemos</h3>
+                            <div class="problemas-grid">
+                                <div class="problema-item fade-in">
+                                    <i class="fas fa-exclamation-circle" aria-hidden="true"></i>
+                                    <h4>[PROBLEMA 1]</h4>
+                                    <p>[DESCRIÇÃO DO PROBLEMA 1]</p>
+                                </div>
+                                <!-- Adicionar mais problemas conforme necessário -->
+                            </div>
+                        </div>
+
+                        <!-- Processo do Serviço -->
+                        <div class="processo-section mt-5">
+                            <h3 class="fade-in">Como Funciona</h3>
+                            <div class="processo-lista">
+                                <div class="processo-item fade-in">
+                                    <div class="processo-numero">1</div>
+                                    <div class="processo-conteudo">
+                                        <h4>[ETAPA 1]</h4>
+                                        <p>[DESCRIÇÃO DA ETAPA 1]</p>
+                                    </div>
+                                </div>
+                                <!-- Adicionar mais etapas conforme necessário -->
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Sidebar -->
+                    <aside class="servico-sidebar">
+                        <!-- Card de Destaque -->
+                        <div class="destaque-card fade-in">
+                            <div class="destaque-header">
+                                <i class="fas fa-star" aria-hidden="true"></i>
+                                <h3>Diferenciais do Serviço</h3>
+                            </div>
+                            <ul class="destaque-lista">
+                                <li>
+                                    <i class="fas fa-check" aria-hidden="true"></i>
+                                    [DIFERENCIAL 1]
+                                </li>
+                                <!-- Adicionar mais diferenciais conforme necessário -->
+                            </ul>
+                            <a href="https://wa.me/5543991869631" 
+                               class="btn btn-primary btn-full"
+                               target="_blank"
+                               rel="noopener noreferrer">
+                                <i class="fab fa-whatsapp" aria-hidden="true"></i>
+                                Solicitar Orçamento
+                            </a>
+                        </div>
+
+                        <!-- Garantias -->
+                        <div class="garantias-card mt-4 fade-in">
+                            <div class="garantias-header">
+                                <i class="fas fa-shield-alt" aria-hidden="true"></i>
+                                <h3>Nossas Garantias</h3>
+                            </div>
+                            <ul class="garantias-lista">
+                                <li>
+                                    <i class="fas fa-check-circle" aria-hidden="true"></i>
+                                    [GARANTIA 1]
+                                </li>
+                                <!-- Adicionar mais garantias conforme necessário -->
+                            </ul>
+                        </div>
+                    </aside>
+                </div>
+            </div>
+        </section>
+
+        <!-- FAQ Section -->
+        <section class="faq-section" aria-labelledby="faq-servico-title">
+            <div class="container">
+                <h2 id="faq-servico-title" class="section-title fade-in">
+                    Dúvidas Frequentes
+                </h2>
+                <div class="faq-container">
+                    <div class="faq-item fade-in">
+                        <div class="faq-question">
+                            <h3>[PERGUNTA 1]</h3>
+                            <i class="fas fa-chevron-down" aria-hidden="true"></i>
+                        </div>
+                        <div class="faq-answer">
+                            <p>[RESPOSTA 1]</p>
+                        </div>
+                    </div>
+                    <!-- Adicionar mais perguntas conforme necessário -->
+                </div>
+            </div>
+        </section>
+
+        <!-- CTA Section -->
+        <section class="cta-section" aria-labelledby="cta-title">
+            <div class="container">
+                <div class="cta-content fade-in">
+                    <h2 id="cta-title">Precisa de [SERVIÇO]?</h2>
+                    <p>Entre em contato agora mesmo e solicite um orçamento gratuito!</p>
+                    <div class="cta-buttons">
+                        <a href="index.html#contato" class="btn btn-primary">
+                            <i class="fas fa-phone-alt" aria-hidden="true"></i>
+                            Fale Conosco
+                        </a>
+                        <a href="https://wa.me/5543991869631" 
+                           class="btn btn-outline"
+                           target="_blank"
+                           rel="noopener noreferrer">
+                            <i class="fab fa-whatsapp" aria-hidden="true"></i>
+                            WhatsApp
+                        </a>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <!-- Footer -->
+    <footer class="footer" role="contentinfo">
+        <div class="container">
+            <div class="footer-grid">
+                <div class="footer-about">
+                    <img src="imagens/logo-zero-grau.webp" 
+                         alt="Logo Zero Grau Refrigeração"
+                         width="150"
+                         height="40"
+                         loading="lazy">
+                    <p>Soluções completas em refrigeração e climatização para sua casa ou empresa.</p>
+                </div>
+                <div class="footer-links">
+                    <h4 class="footer-title">Menu</h4>
+                    <ul>
+                        <li><a href="/#inicio">Início</a></li>
+                        <li><a href="/#servicos">Serviços</a></li>
+                        <li><a href="/#sobre">Sobre</a></li>
+                        <li><a href="/#contato">Contato</a></li>
+                    </ul>
+                </div>
+                <div class="footer-links">
+                    <h4 class="footer-title">Serviços</h4>
+                    <ul>
+                        <li><a href="/servico-manutencao-ar-condicionado.html">Ar Condicionado</a></li>
+                        <li><a href="/servico-conserto-geladeiras.html">Geladeiras</a></li>
+                        <li><a href="/servico-instalacao-camaras-frias.html">Câmaras Frias</a></li>
+                    </ul>
+                </div>
+                <div class="footer-links">
+                    <h4 class="footer-title">Contato</h4>
+                    <ul>
+                        <li>
+                            <a href="tel:+551199999999">
+                                <i class="fas fa-phone" aria-hidden="true"></i>
+                                (11) 9999-9999
+                            </a>
+                        </li>
+                        <li>
+                            <a href="https://wa.me/5543991869631">
+                                <i class="fab fa-whatsapp" aria-hidden="true"></i>
+                                WhatsApp
+                            </a>
+                        </li>
+                        <li>
+                            <a href="mailto:zerograuempresarial@gmail.com">
+                                <i class="fas fa-envelope" aria-hidden="true"></i>
+                                Email
+                            </a>
+                        </li>
+                    </ul>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2024 Zero Grau Refrigeração. Todos os direitos reservados.</p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- WhatsApp Float -->
+    <a href="https://wa.me/5543991869631" 
+       class="whatsapp-float" 
+       target="_blank" 
+       rel="noopener noreferrer"
+       aria-label="Fale conosco pelo WhatsApp">
+        <i class="fab fa-whatsapp" aria-hidden="true"></i>
+        <span class="sr-only">Chame no WhatsApp</span>
+    </a>
+
+    <!-- Scripts -->
+    <script type="module" src="js/main.js"></script>
+</body>
+</html> 

@@ -1,0 +1,162 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Teste Menu Mobile - Zero Grau</title>
+    <link rel="icon" type="image/png" href="imagens/favicon.png">
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+        
+        body {
+            font-family: Arial, sans-serif;
+            background: #f0f0f0;
+            padding: 20px;
+        }
+        
+        h1 {
+            text-align: center;
+            color: #333;
+            margin-bottom: 30px;
+        }
+        
+        .test-container {
+            max-width: 800px;
+            margin: 0 auto;
+            background: white;
+            padding: 20px;
+            border-radius: 10px;
+            box-shadow: 0 4px 12px rgba(0,0,0,0.1);
+        }
+        
+        .menu-toggle {
+            display: flex !important;
+            flex-direction: column !important;
+            justify-content: center !important;
+            align-items: center !important;
+            width: 44px !important;
+            height: 44px !important;
+            background: rgba(255, 255, 255, 0.95) !important;
+            border: 2px solid rgba(0, 0, 0, 0.2) !important;
+            border-radius: 12px !important;
+            cursor: pointer !important;
+            padding: 8px !important;
+            gap: 4px !important;
+            transition: all 0.3s ease !important;
+            box-shadow: 0 4px 12px rgba(0, 0, 0, 0.2) !important;
+            backdrop-filter: blur(8px) !important;
+            margin: 20px auto;
+        }
+        
+        .menu-toggle span {
+            display: block !important;
+            width: 24px !important;
+            height: 3px !important;
+            background: #000000 !important;
+            border-radius: 2px !important;
+            transition: all 0.3s ease !important;
+            box-shadow: 0 1px 2px rgba(0, 0, 0, 0.2) !important;
+            margin: 0 !important;
+        }
+        
+        .menu-toggle:hover {
+            background: #333333 !important;
+            border-color: #333333 !important;
+            transform: translateY(-2px) !important;
+            box-shadow: 0 8px 25px rgba(0, 0, 0, 0.3) !important;
+        }
+        
+        .menu-toggle:hover span {
+            background: white !important;
+        }
+        
+        .menu-toggle.active span:nth-child(1) {
+            transform: translateY(7px) rotate(45deg) !important;
+        }
+        
+        .menu-toggle.active span:nth-child(2) {
+            opacity: 0 !important;
+        }
+        
+        .menu-toggle.active span:nth-child(3) {
+            transform: translateY(-7px) rotate(-45deg) !important;
+        }
+        
+        .status {
+            text-align: center;
+            margin: 20px 0;
+            padding: 15px;
+            background: #e8f5e8;
+            border: 1px solid #4caf50;
+            border-radius: 8px;
+            color: #2e7d32;
+        }
+        
+        .instructions {
+            background: #fff3cd;
+            border: 1px solid #ffc107;
+            padding: 15px;
+            border-radius: 8px;
+            margin: 20px 0;
+        }
+    </style>
+</head>
+<body>
+    <div class="test-container">
+        <h1>🔧 Teste do Menu Mobile</h1>
+        
+        <div class="status">
+            ✅ Servidor funcionando em: http://127.0.0.1:5500/test-menu.html
+        </div>
+        
+        <div class="instructions">
+            <h3>📱 Teste o menu hamburger abaixo:</h3>
+            <p>• <strong>Deve aparecer com 3 barras PRETAS</strong></p>
+            <p>• <strong>Hover:</strong> fundo cinza, barras brancas</p>
+            <p>• <strong>Clique:</strong> animação de X</p>
+        </div>
+        
+        <!-- MENU DE TESTE -->
+        <div style="text-align: center;">
+            <p><strong>👇 Menu Mobile Teste:</strong></p>
+            <button class="menu-toggle" id="test-menu" onclick="toggleMenu()">
+                <span></span>
+                <span></span>
+                <span></span>
+            </button>
+        </div>
+        
+        <div class="instructions">
+            <h3>🔍 Se as barras ainda aparecem cinzas:</h3>
+            <p>1. <strong>Ctrl+F5</strong> para forçar refresh</p>
+            <p>2. <strong>Ctrl+Shift+Delete</strong> → limpar cache</p>
+            <p>3. <strong>Modo privado:</strong> Ctrl+Shift+N</p>
+            <p>4. <strong>Teste no mobile</strong> redimensionando a janela</p>
+        </div>
+    </div>
+    
+    <script>
+        function toggleMenu() {
+            const menu = document.getElementById('test-menu');
+            menu.classList.toggle('active');
+        }
+        
+        // Debug info
+        console.log('🔧 Menu teste carregado!');
+        console.log('📱 Largura da tela:', window.innerWidth);
+        
+        // Verificar se as barras estão pretas
+        setTimeout(() => {
+            const spans = document.querySelectorAll('.menu-toggle span');
+            spans.forEach((span, index) => {
+                const bgColor = window.getComputedStyle(span).backgroundColor;
+                console.log(`Barra ${index + 1} cor:`, bgColor);
+            });
+        }, 1000);
+    </script>
+</body>
+</html> 

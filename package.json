@@ -1,0 +1,24 @@
+{
+  "name": "precistemp-website",
+  "version": "1.0.0",
+  "description": "Site profissional da Precistemp - Refrigeração e Climatização",
+  "type": "module",
+  "scripts": {
+    "dev": "vite",
+    "build": "vite build",
+    "preview": "vite preview",
+    "optimize": "npm run build && npm run compress-images"
+  },
+  "devDependencies": {
+    "vite": "^5.0.0",
+    "autoprefixer": "^10.4.16",
+    "postcss": "^8.4.32",
+    "cssnano": "^6.0.1",
+    "@vitejs/plugin-legacy": "^5.0.0"
+  },
+  "browserslist": [
+    "> 1%",
+    "last 2 versions",
+    "not dead"
+  ]
+} 
